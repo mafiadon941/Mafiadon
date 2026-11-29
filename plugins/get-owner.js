@@ -16,7 +16,7 @@ cmd({
     // Get values from userConfig with fallback to config
     const OWNER_NUMBER = userConfig?.OWNER_NUMBER || config.OWNER_NUMBER || "+923473265485";
     const OWNER_NAME = userConfig?.OWNER_NAME || config.OWNER_NAME || "Bot Owner";
-    const TEAM_NAME = "MUDASIR MD TEAM"; // Direct hardcoded as requested
+    const TEAM_NAME = "MAFIA MD TEAM"; // Direct hardcoded as requested
 
     await sock.sendPresenceUpdate("composing", from);
 
