@@ -64,8 +64,8 @@ async (conn, mek, m, { from, pushname, reply }) => {
         });
 
         // Config variables setup
-        const botName = config.BOT_NAME || "MUDASIR MD";
-        const ownerName = config.OWNER_NAME || "MUDASIR TECH";
+        const botName = config.BOT_NAME || "MAFIA MD";
+        const ownerName = config.OWNER_NAME || "MAFIA TECH";
         const uptime = runtime(process.uptime());
         const ramUsed = (process.memoryUsage().heapUsed / 1024 / 1024).toFixed(2);
         const totalRam = (os.totalmem() / 1024 / 1024 / 1024).toFixed(2);
@@ -87,7 +87,7 @@ ${menuSections}
 > *✨ Powered by ${botName} ✨*`;
 
         // Image URL Selection (Fallback set to requested catbox link)
-        let imageToUse = config.BOT_IMAGE || "https://files.catbox.moe/utq5vt.jpg";
+        let imageToUse = config.BOT_IMAGE || "https://i.ibb.co/qLBWCqbW/mudasirmd.jpg";
 
         // Menu Image Message
         await conn.sendMessage(from, { 
@@ -106,7 +106,8 @@ ${menuSections}
         }, { quoted: mek });
 
     } catch (e) { 
-        const botName = config.BOT_NAME || "MUDASIR MD";
+        const botName = config.BOT_NAME || "MAFIA MD 
+MD";
         reply(`❌ *Error:* ${e.message}\n\n*_Powered by ${botName}_*`); 
     } 
 });
